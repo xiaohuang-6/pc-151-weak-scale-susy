@@ -1,0 +1,159 @@
+{
+  "theorem": "T5_inelastic_DM_and_compressed_higgsino_accounting",
+  "inelastic_kinematics": {
+    "symbolic_Delta_max": "m_A*m_chi*v**2/(2*(m_A + m_chi))",
+    "table": [
+      {
+        "target": "Xe_131",
+        "m_chi_GeV": 100.0,
+        "mu_A_GeV": 55.01547238862683,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 184.30490240766062,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 45116.72233231045
+      },
+      {
+        "target": "Xe_131",
+        "m_chi_GeV": 200.0,
+        "mu_A_GeV": 75.89150828024107,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 254.24078754346064,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 32706.133373617602
+      },
+      {
+        "target": "Xe_131",
+        "m_chi_GeV": 500.0,
+        "mu_A_GeV": 98.26363459601014,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 329.188659083178,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 25259.779998401893
+      },
+      {
+        "target": "Xe_131",
+        "m_chi_GeV": 1100.0,
+        "mu_A_GeV": 110.0619069699382,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 368.7135298885287,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 22552.01513468709
+      },
+      {
+        "target": "Ar_40",
+        "m_chi_GeV": 100.0,
+        "mu_A_GeV": 27.119719207364543,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 90.85257264590466,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 91524.46501232701
+      },
+      {
+        "target": "Ar_40",
+        "m_chi_GeV": 200.0,
+        "mu_A_GeV": 31.373987921611263,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 105.10461023010429,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 79113.87605363417
+      },
+      {
+        "target": "Ar_40",
+        "m_chi_GeV": 500.0,
+        "mu_A_GeV": 34.63378806710197,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 116.02512261685865,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 71667.52267841846
+      },
+      {
+        "target": "Ar_40",
+        "m_chi_GeV": 1100.0,
+        "mu_A_GeV": 35.99371387596912,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 120.58094996147186,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 68959.75781470365
+      },
+      {
+        "target": "Ge_73",
+        "m_chi_GeV": 100.0,
+        "mu_A_GeV": 40.35349504259267,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 135.18646014881003,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 61509.363417436856
+      },
+      {
+        "target": "Ge_73",
+        "m_chi_GeV": 200.0,
+        "mu_A_GeV": 50.553559006329294,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 169.35724359875826,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 49098.77445874401
+      },
+      {
+        "target": "Ge_73",
+        "m_chi_GeV": 500.0,
+        "mu_A_GeV": 59.59120087547894,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 199.63384816779134,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 41652.4210835283
+      },
+      {
+        "target": "Ge_73",
+        "m_chi_GeV": 1100.0,
+        "mu_A_GeV": 63.734489726366256,
+        "v_max_km_s": 776.0,
+        "Delta_m0_max_keV": 213.51409701697503,
+        "M1_eq_M2_upper_TeV_for_Z_closure": 38944.6562198135
+      }
+    ]
+  },
+  "dirac_higgsino_Z_exchange": {
+    "target": "Xe_131 (Z=54, N=77)",
+    "sigma_SI_cm2": 5.7610144179758024e-40,
+    "LZ_2024_headline_40GeV_cm2": 2.2e-48,
+    "ratio_to_LZ_40GeV": 261864291.72617283,
+    "requires_Majorana_splitting": true
+  },
+  "compressed_higgsino_rectangle": {
+    "m_range_GeV": [
+      103.5,
+      1100.0
+    ],
+    "dm_range_GeV": [
+      0.1,
+      100.0
+    ],
+    "total_log10_area_decades2": 3.0793570060958655,
+    "naturalness_DeltaEW_le_30_m_max_GeV": 353.1692180756273,
+    "naturalness_DeltaEW_le_30_area_decades2": 1.5991274820891666,
+    "naturalness_DeltaEW_le_30_fraction": 0.5193056469008138,
+    "headline_outer_boxes_note": "Strictly rectangular headline bounds, NOT digitized curved exclusion contours.",
+    "headline_outer_boxes": [
+      {
+        "name": "CMS_SUS_24_012_soft_tracks_2604.25604_outer_headline_box",
+        "m_range_GeV": [
+          103.5,
+          185.0
+        ],
+        "dm_range_GeV": [
+          0.28,
+          1.15
+        ],
+        "note": "Headline 95% CL statement: chargino masses up to 185 GeV for dm in [0.28, 1.15] GeV (verify verbatim in 2604.25604.txt)",
+        "log10_area_decades2": 0.15475399185910702,
+        "fraction_of_rect": 0.050255294060661856
+      },
+      {
+        "name": "ATLAS_disappearing_track_2603.08315_pure_higgsino_slice",
+        "m_range_GeV": [
+          103.5,
+          225.0
+        ],
+        "dm_range_GeV": [
+          0.3,
+          0.36
+        ],
+        "note": "Representative pure-higgsino radiative band (verify verbatim lifetime/mass bounds in 2603.08315.txt)",
+        "log10_area_decades2": 0.02670325510725579,
+        "fraction_of_rect": 0.00867169836248096
+      }
+    ],
+    "union_headline_area_decades2": 0.16148525211570663,
+    "union_fraction_of_R_H": 0.052441224514089134,
+    "uncovered_fraction_lower_bound_vs_boxes": 0.9475587754859108
+  }
+}

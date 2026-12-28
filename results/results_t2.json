@@ -1,0 +1,485 @@
+{
+  "theorem": "T2_electroweakinos_higgs_naturalness",
+  "inputs": {
+    "mZ_GeV": 91.1879,
+    "mW_GeV": 80.3625,
+    "mh_GeV": 125.2,
+    "mt_pole_GeV": 172.57,
+    "v_ew_GeV": 246.22
+  },
+  "symbolic_invariants": {
+    "tr_MN": "M_1 + M_2",
+    "tr_MN_sq": "M_1**2 + M_2**2 + 2*m_Z**2 + 2*mu**2",
+    "det_MN": "-mu*(M_1*M_2*mu - 2*M_1*c_W**2*c_b*m_Z**2*s_b - 2*M_2*c_b*m_Z**2*s_W**2*s_b)",
+    "tr_XTX": "M_2**2 + 2*m_W**2 + mu**2",
+    "det_X": "M_2*mu - 2*c_b*m_W**2*s_b"
+  },
+  "symbolic_splittings": {
+    "higgsino_dlam_plus_O1": "-m_Z**2*(s_2b + 1)*(M_1*c_W**2 + M_2*s_W**2)/(2*M_1*M_2)",
+    "higgsino_dlam_minus_O1": "m_Z**2*(s_2b - 1)*(M_1*c_W**2 + M_2*s_W**2)/(2*M_1*M_2)",
+    "higgsino_dm0_pos_mu_O1": "-m_Z**2*(M_1*c_W**2 + M_2*s_W**2)/(M_1*M_2)",
+    "higgsino_dmc_pos_mu_O1": "-m_Z**2*(M_1p*c_W**2*s_2b - M_1p*c_W**2 - M_2p*s_2b*s_W**2 - M_2p*s_W**2)/(2*M_1p*M_2p)",
+    "higgsino_large_tanb_ratio_dmc_over_dm0": "1/2",
+    "wino_dm_tree_O0": "0",
+    "wino_dm_tree_O1": "0",
+    "wino_dm_tree_O2": "0",
+    "wino_dm_tree_O3": "m_W**4*s_2b/mu_w**3",
+    "wino_dm_IMS_eq2_formula": "m_W**4*s_2b**2*s_W**2/(c_W**2*mu_w**2*(M_1p - M_2p))",
+    "wino_dm_IMS_eq2_keV_at_dM300_mu100TeV_tb10": 0.15676119092119814,
+    "wino_dm_IMS_eq2_keV_times_tb2_large_tb": 15.991209085871422
+  },
+  "higgsino_numerical_grid": [
+    {
+      "M1_eq_M2_GeV": 500.0,
+      "mu_GeV": 200.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 176.98857402723672,
+      "m_chi2_0_GeV": 201.21823178577313,
+      "m_chi1_pm_GeV": 182.65873076097975,
+      "dm0_tree_exact_GeV": 24.22965775853642,
+      "dmc_tree_exact_GeV": 5.670156733743022,
+      "dm0_O1_approx_GeV": 16.63046621282,
+      "dmc_O1_approx_GeV": 4.634409341538,
+      "dm0_O1_rel_err": 0.3136318152508418,
+      "dmc_O1_rel_err": 0.18266644836134852
+    },
+    {
+      "M1_eq_M2_GeV": 500.0,
+      "mu_GeV": 200.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 184.62873797463683,
+      "m_chi2_0_GeV": 204.8148371738973,
+      "m_chi1_pm_GeV": 191.29639016351615,
+      "dm0_tree_exact_GeV": 20.18609919926045,
+      "dmc_tree_exact_GeV": 6.667652188879322,
+      "dm0_O1_approx_GeV": 16.63046621282,
+      "dmc_O1_approx_GeV": 7.40413811510505,
+      "dm0_O1_rel_err": 0.17614264902506363,
+      "dmc_O1_rel_err": 0.11045656032479902
+    },
+    {
+      "M1_eq_M2_GeV": 500.0,
+      "mu_GeV": 200.0,
+      "tanb": 40.0,
+      "m_chi1_0_GeV": 186.51435802395116,
+      "m_chi2_0_GeV": 205.68388649996248,
+      "m_chi1_pm_GeV": 193.45035159727297,
+      "dm0_tree_exact_GeV": 19.169528476011312,
+      "dmc_tree_exact_GeV": 6.935993573321811,
+      "dm0_O1_approx_GeV": 16.63046621282,
+      "dmc_O1_approx_GeV": 8.085325313476083,
+      "dm0_O1_rel_err": 0.1324530369314345,
+      "dmc_O1_rel_err": 0.16570542172573421
+    },
+    {
+      "M1_eq_M2_GeV": 1000.0,
+      "mu_GeV": 200.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 190.7762436174925,
+      "m_chi2_0_GeV": 200.7034723232988,
+      "m_chi1_pm_GeV": 193.33734920991142,
+      "dm0_tree_exact_GeV": 9.9272287058063,
+      "dmc_tree_exact_GeV": 2.561105592418918,
+      "dm0_O1_approx_GeV": 8.31523310641,
+      "dmc_O1_approx_GeV": 2.317204670769,
+      "dm0_O1_rel_err": 0.1623812291595,
+      "dmc_O1_rel_err": 0.09523266919250993
+    },
+    {
+      "M1_eq_M2_GeV": 1000.0,
+      "mu_GeV": 200.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 193.88530594971164,
+      "m_chi2_0_GeV": 202.80093028387785,
+      "m_chi1_pm_GeV": 197.34744685227858,
+      "dm0_tree_exact_GeV": 8.915624334166226,
+      "dmc_tree_exact_GeV": 3.4621409025669503,
+      "dm0_O1_approx_GeV": 8.31523310641,
+      "dmc_O1_approx_GeV": 3.702069057552525,
+      "dm0_O1_rel_err": 0.06734146765868348,
+      "dmc_O1_rel_err": 0.0693005171475498
+    },
+    {
+      "M1_eq_M2_GeV": 1000.0,
+      "mu_GeV": 200.0,
+      "tanb": 40.0,
+      "m_chi1_0_GeV": 194.64610231008075,
+      "m_chi2_0_GeV": 203.31228819070802,
+      "m_chi1_pm_GeV": 198.33519829929685,
+      "dm0_tree_exact_GeV": 8.666185880627243,
+      "dmc_tree_exact_GeV": 3.6890959892160837,
+      "dm0_O1_approx_GeV": 8.31523310641,
+      "dmc_O1_approx_GeV": 4.042662656738042,
+      "dm0_O1_rel_err": 0.040496797443703235,
+      "dmc_O1_rel_err": 0.09584100510138513
+    },
+    {
+      "M1_eq_M2_GeV": 2000.0,
+      "mu_GeV": 200.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 195.85675546601217,
+      "m_chi2_0_GeV": 200.38113729967668,
+      "m_chi1_pm_GeV": 197.07021857793285,
+      "dm0_tree_exact_GeV": 4.524381833664512,
+      "dmc_tree_exact_GeV": 1.2134631119206885,
+      "dm0_O1_approx_GeV": 4.157616553205,
+      "dmc_O1_approx_GeV": 1.1586023353845,
+      "dm0_O1_rel_err": 0.08106417493999425,
+      "dmc_O1_rel_err": 0.04521009002849204
+    },
+    {
+      "M1_eq_M2_GeV": 2000.0,
+      "mu_GeV": 200.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 197.24985541097456,
+      "m_chi2_0_GeV": 201.52313670876913,
+      "m_chi1_pm_GeV": 199.02988481228655,
+      "dm0_tree_exact_GeV": 4.273281297794575,
+      "dmc_tree_exact_GeV": 1.7800294013120057,
+      "dm0_O1_approx_GeV": 4.157616553205,
+      "dmc_O1_approx_GeV": 1.8510345287762624,
+      "dm0_O1_rel_err": 0.02706696248835035,
+      "dmc_O1_rel_err": 0.03988986216290633
+    },
+    {
+      "M1_eq_M2_GeV": 2000.0,
+      "mu_GeV": 200.0,
+      "tanb": 40.0,
+      "m_chi1_0_GeV": 197.59131294780732,
+      "m_chi2_0_GeV": 201.80281911605468,
+      "m_chi1_pm_GeV": 199.51193368457248,
+      "dm0_tree_exact_GeV": 4.211506168247351,
+      "dmc_tree_exact_GeV": 1.9206207367651593,
+      "dm0_O1_approx_GeV": 4.157616553205,
+      "dmc_O1_approx_GeV": 2.021331328369021,
+      "dm0_O1_rel_err": 0.012795805797140129,
+      "dmc_O1_rel_err": 0.05243648039200348
+    },
+    {
+      "M1_eq_M2_GeV": 5000.0,
+      "mu_GeV": 200.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 198.4420767949447,
+      "m_chi2_0_GeV": 200.16048054366615,
+      "m_chi1_pm_GeV": 198.9135975505252,
+      "dm0_tree_exact_GeV": 1.7184037487214285,
+      "dmc_tree_exact_GeV": 0.4715207555804727,
+      "dm0_O1_approx_GeV": 1.663046621282,
+      "dmc_O1_approx_GeV": 0.4634409341538,
+      "dm0_O1_rel_err": 0.03221427297316869,
+      "dmc_O1_rel_err": 0.01713566440299309
+    },
+    {
+      "M1_eq_M2_GeV": 5000.0,
+      "mu_GeV": 200.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 198.96433773674755,
+      "m_chi2_0_GeV": 200.64267365849764,
+      "m_chi1_pm_GeV": 199.6921622754885,
+      "dm0_tree_exact_GeV": 1.6783359217500833,
+      "dmc_tree_exact_GeV": 0.7278245387409294,
+      "dm0_O1_approx_GeV": 1.663046621282,
+      "dmc_O1_approx_GeV": 0.740413811510505,
+      "dm0_O1_rel_err": 0.009109797550028187,
+      "dmc_O1_rel_err": 0.017297126023469545
+    },
+    {
+      "M1_eq_M2_GeV": 5000.0,
+      "mu_GeV": 200.0,
+      "tanb": 40.0,
+      "m_chi1_0_GeV": 199.0925909556298,
+      "m_chi2_0_GeV": 200.76107239751693,
+      "m_chi1_pm_GeV": 199.88364474002202,
+      "dm0_tree_exact_GeV": 1.668481441887133,
+      "dmc_tree_exact_GeV": 0.7910537843922348,
+      "dm0_O1_approx_GeV": 1.663046621282,
+      "dmc_O1_approx_GeV": 0.8085325313476084,
+      "dm0_O1_rel_err": 0.0032573455530832567,
+      "dmc_O1_rel_err": 0.022095522833257636
+    },
+    {
+      "M1_eq_M2_GeV": 10000.0,
+      "mu_GeV": 200.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 199.2365778633195,
+      "m_chi2_0_GeV": 200.08167101313416,
+      "m_chi1_pm_GeV": 199.47025680974662,
+      "dm0_tree_exact_GeV": 0.8450931498146758,
+      "dmc_tree_exact_GeV": 0.2336789464271277,
+      "dm0_O1_approx_GeV": 0.831523310641,
+      "dmc_O1_approx_GeV": 0.2317204670769,
+      "dm0_O1_rel_err": 0.016057211180390597,
+      "dmc_O1_rel_err": 0.008381068898898161
+    },
+    {
+      "M1_eq_M2_GeV": 10000.0,
+      "mu_GeV": 200.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 199.4922029776251,
+      "m_chi2_0_GeV": 200.32728344326569,
+      "m_chi1_pm_GeV": 199.8591531842065,
+      "dm0_tree_exact_GeV": 0.8350804656405705,
+      "dmc_tree_exact_GeV": 0.3669502065813741,
+      "dm0_O1_approx_GeV": 0.831523310641,
+      "dmc_O1_approx_GeV": 0.3702069057552525,
+      "dm0_O1_rel_err": 0.00425965538164257,
+      "dmc_O1_rel_err": 0.008875043849188174
+    },
+    {
+      "M1_eq_M2_GeV": 10000.0,
+      "mu_GeV": 200.0,
+      "tanb": 40.0,
+      "m_chi1_0_GeV": 199.55502340362446,
+      "m_chi2_0_GeV": 200.38764134319823,
+      "m_chi1_pm_GeV": 199.954798512038,
+      "dm0_tree_exact_GeV": 0.8326179395737678,
+      "dmc_tree_exact_GeV": 0.3997751084135548,
+      "dm0_O1_approx_GeV": 0.831523310641,
+      "dmc_O1_approx_GeV": 0.4042662656738042,
+      "dm0_O1_rel_err": 0.0013146833388290556,
+      "dmc_O1_rel_err": 0.011234209348530652
+    },
+    {
+      "M1_eq_M2_GeV": 50000.0,
+      "mu_GeV": 200.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 199.84973143136173,
+      "m_chi2_0_GeV": 200.01657037934257,
+      "m_chi1_pm_GeV": 199.89615185564836,
+      "dm0_tree_exact_GeV": 0.16683894798083526,
+      "dmc_tree_exact_GeV": 0.046420424286622096,
+      "dm0_O1_approx_GeV": 0.1663046621282,
+      "dmc_O1_approx_GeV": 0.04634409341538,
+      "dm0_O1_rel_err": 0.0032024048287372774,
+      "dmc_O1_rel_err": 0.0016443380777994554
+    },
+    {
+      "M1_eq_M2_GeV": 50000.0,
+      "mu_GeV": 200.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 199.89999873174767,
+      "m_chi2_0_GeV": 200.06643722887407,
+      "m_chi1_pm_GeV": 199.9739062420996,
+      "dm0_tree_exact_GeV": 0.16643849712638936,
+      "dmc_tree_exact_GeV": 0.07390751035191197,
+      "dm0_O1_approx_GeV": 0.1663046621282,
+      "dmc_O1_approx_GeV": 0.0740413811510505,
+      "dm0_O1_rel_err": 0.0008041108307277079,
+      "dmc_O1_rel_err": 0.0018113287607863134
+    },
+    {
+      "M1_eq_M2_GeV": 50000.0,
+      "mu_GeV": 200.0,
+      "tanb": 40.0,
+      "m_chi1_0_GeV": 199.9123595532924,
+      "m_chi2_0_GeV": 200.07869956351865,
+      "m_chi1_pm_GeV": 199.99302915903965,
+      "dm0_tree_exact_GeV": 0.16634001022627384,
+      "dmc_tree_exact_GeV": 0.08066960574726455,
+      "dm0_O1_approx_GeV": 0.1663046621282,
+      "dmc_O1_approx_GeV": 0.08085325313476084,
+      "dm0_O1_rel_err": 0.00021250508537158557,
+      "dmc_O1_rel_err": 0.0022765375607715944
+    }
+  ],
+  "higgsino_neg_mu_check": {
+    "M1_eq_M2_GeV": 5000.0,
+    "mu_GeV": -200.0,
+    "tanb": 10.0,
+    "dmc_exact_GeV": 0.8971348737370488,
+    "dmc_O1_approx_GeV": 0.9226328097714951
+  },
+  "higgsino_crossover_tanb10": {
+    "M_cross_0p355GeV_GeV": 10428.363542401477,
+    "M_cross_1p0GeV_GeV": 3702.0690575525246
+  },
+  "wino_numerical_grid": [
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 2000.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 496.3807842461485,
+      "m_chi1_pm_GeV": 496.3933781318964,
+      "dm_tree_exact_GeV": 0.012593885747930432,
+      "dm_IMS_eq2_GeV": 0.006396483634348569,
+      "dm_IMS_eq2_rel_err": 0.4920961042226613
+    },
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 2000.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 498.45789245316263,
+      "m_chi1_pm_GeV": 498.4608590286109,
+      "dm_tree_exact_GeV": 0.0029665754483055857,
+      "dm_IMS_eq2_GeV": 0.00039190297730299533,
+      "dm_IMS_eq2_rel_err": 0.8678938108495309
+    },
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 5000.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 498.8248395051315,
+      "m_chi1_pm_GeV": 498.82616230336515,
+      "dm_tree_exact_GeV": 0.0013227982336547143,
+      "dm_IMS_eq2_GeV": 0.001023437381495771,
+      "dm_IMS_eq2_rel_err": 0.22630877827214008
+    },
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 5000.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 499.6111444810336,
+      "m_chi1_pm_GeV": 499.61130547039664,
+      "dm_tree_exact_GeV": 0.00016098936302156412,
+      "dm_IMS_eq2_GeV": 6.270447636847925e-05,
+      "dm_IMS_eq2_rel_err": 0.6105054694819797
+    },
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 10000.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 499.4494318482068,
+      "m_chi1_pm_GeV": 499.4497220755882,
+      "dm_tree_exact_GeV": 0.00029022738141595736,
+      "dm_IMS_eq2_GeV": 0.00025585934537394276,
+      "dm_IMS_eq2_rel_err": 0.11841762095065014
+    },
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 10000.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 499.8394100658556,
+      "m_chi1_pm_GeV": 499.83943577331786,
+      "dm_tree_exact_GeV": 2.5707462267023742e-05,
+      "dm_IMS_eq2_GeV": 1.5676119092119813e-05,
+      "dm_IMS_eq2_rel_err": 0.3902113351644062
+    },
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 50000.0,
+      "tanb": 2.0,
+      "m_chi1_0_GeV": 499.8953575914553,
+      "m_chi1_pm_GeV": 499.89536808329694,
+      "dm_tree_exact_GeV": 1.0491841656622503e-05,
+      "dm_IMS_eq2_GeV": 1.023437381495771e-05,
+      "dm_IMS_eq2_rel_err": 0.02453981389456797
+    },
+    {
+      "M2_GeV": 500.0,
+      "M1_GeV": 800.0,
+      "mu_GeV": 50000.0,
+      "tanb": 10.0,
+      "m_chi1_0_GeV": 499.97312830621314,
+      "m_chi1_pm_GeV": 499.97312899988054,
+      "dm_tree_exact_GeV": 6.936673780034353e-07,
+      "dm_IMS_eq2_GeV": 6.270447636847925e-07,
+      "dm_IMS_eq2_rel_err": 0.09604403555836936
+    }
+  ],
+  "higgs_1loop_stop_mixing": {
+    "tree_det_MH2": "c_2b**2*m_A**2*m_Z**2",
+    "f_mix_expr": "x**2*(1 - x**2/12)",
+    "critical_points_Xt_over_MS": [
+      "0",
+      "-sqrt(6)",
+      "sqrt(6)"
+    ],
+    "f_mix_max": 3,
+    "MS_required_table_1loop": [
+      {
+        "tanb": 2.0,
+        "m_h_tree_GeV": 54.71274,
+        "M_S_zero_mix_TeV": 2.9890694847923527,
+        "M_S_max_mix_TeV": 0.6669515528365023
+      },
+      {
+        "tanb": 3.0,
+        "m_h_tree_GeV": 72.95032,
+        "M_S_zero_mix_TeV": 1.7706841967647051,
+        "M_S_max_mix_TeV": 0.3950930483964025
+      },
+      {
+        "tanb": 5.0,
+        "m_h_tree_GeV": 84.17344615384616,
+        "M_S_zero_mix_TeV": 1.1910034556962608,
+        "M_S_max_mix_TeV": 0.26574879180684
+      },
+      {
+        "tanb": 10.0,
+        "m_h_tree_GeV": 89.38219900990099,
+        "M_S_zero_mix_TeV": 0.9718990181923679,
+        "M_S_max_mix_TeV": 0.21685998357736477
+      },
+      {
+        "tanb": 20.0,
+        "m_h_tree_GeV": 90.73309750623442,
+        "M_S_zero_mix_TeV": 0.9201466138361946,
+        "M_S_max_mix_TeV": 0.2053124613053055
+      },
+      {
+        "tanb": 50.0,
+        "m_h_tree_GeV": 91.11497884846061,
+        "M_S_zero_mix_TeV": 0.905888196247953,
+        "M_S_max_mix_TeV": 0.202130978305378
+      }
+    ]
+  },
+  "ewsb_naturalness_Delta_EW": {
+    "lower_bound_formula": "Delta_EW >= 2 * mu^2 / m_Z^2",
+    "mu_max_table": [
+      {
+        "Delta_EW_max": 10,
+        "abs_mu_max_GeV": 203.9023431254531
+      },
+      {
+        "Delta_EW_max": 30,
+        "abs_mu_max_GeV": 353.1692180756273
+      },
+      {
+        "Delta_EW_max": 50,
+        "abs_mu_max_GeV": 455.9395
+      },
+      {
+        "Delta_EW_max": 100,
+        "abs_mu_max_GeV": 644.7958245216078
+      },
+      {
+        "Delta_EW_max": 300,
+        "abs_mu_max_GeV": 1116.8191285796909
+      },
+      {
+        "Delta_EW_max": 1000,
+        "abs_mu_max_GeV": 2039.0234312545308
+      }
+    ],
+    "benchmark_mu_Delta_EW_min": {
+      "LEP_103p5": {
+        "mu_GeV": 103.5,
+        "Delta_EW_min": 2.5765363070199925
+      },
+      "CMS_2026_185": {
+        "mu_GeV": 185.0,
+        "Delta_EW_min": 8.231879867232303
+      },
+      "ATLAS_DT_225": {
+        "mu_GeV": 225.0,
+        "Delta_EW_min": 12.176447575708849
+      },
+      "natural_300": {
+        "mu_GeV": 300.0,
+        "Delta_EW_min": 21.647017912371286
+      },
+      "higgsino_DM_1100": {
+        "mu_GeV": 1100.0,
+        "Delta_EW_min": 291.0321297107695
+      }
+    }
+  }
+}

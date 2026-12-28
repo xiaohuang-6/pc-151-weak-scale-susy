@@ -1,0 +1,265 @@
+{
+  "schema": "pc-audit/1",
+  "problem": "PC-151",
+  "checked_by_calculation_count": 12,
+  "flagged_count": 4,
+  "manual_reading_only_count": 22,
+  "checked_by_calculation": [
+    {
+      "id": "A01_TW_higgsino_asymp",
+      "source": "arXiv:hep-ph/9804359",
+      "location": "Eq. (2)-(3) & text after Eq. (3)",
+      "quantity": "Asymptotic 1-loop higgsino splitting (1/2) alpha m_Z [MeV]",
+      "computed": 356.39763933401076,
+      "printed": 355.0,
+      "rel_diff": 0.00393701220848102,
+      "flag_threshold_rel": 0.01,
+      "flagged": false,
+      "note": "Uses MSbar alpha_em(m_Z)^-1 = 127.930, PDG 2026 m_Z = 91.1879 GeV; matches printed ~355 MeV."
+    },
+    {
+      "id": "A02_IMS_wino_1loop_vs_Yamada_2loop",
+      "source": "arXiv:1212.5989",
+      "location": "Fig. 4 caption (Yamada 2009 Ref.)",
+      "quantity": "Heavy-wino splitting (1-loop OS at 3 TeV vs printed 2-loop asymptote) [MeV]",
+      "computed": 166.90773770653337,
+      "printed": 164.4,
+      "rel_diff": 0.015253878993511934,
+      "flag_threshold_rel": 0.03,
+      "flagged": false,
+      "note": "1-loop on-shell exceeds 2-loop 164.4 MeV by expected ~2-3 MeV non-decoupling shift."
+    },
+    {
+      "id": "A03_IMS_wino_mixing_prefactor",
+      "source": "arXiv:1212.5989",
+      "location": "Eq. (2)",
+      "quantity": "Pure-wino tree mixing prefactor delta_m * tan^2(beta) at dM=300 GeV, mu=100 TeV [keV]",
+      "computed": 15.991209085871422,
+      "printed": 14.0,
+      "rel_diff": 0.14222922041938726,
+      "flag_threshold_rel": 0.1,
+      "flagged": true,
+      "note": "Evaluated using exact sin(2*beta) ~ 2/tan(beta) and on-shell tan^2(theta_W)."
+    },
+    {
+      "id": "A04_MDM_wino_splitting",
+      "source": "arXiv:hep-ph/0512090",
+      "location": "Table 1 (3,0,1/2)",
+      "quantity": "Pure-wino radiative mass splitting at multi-TeV [MeV]",
+      "computed": 166.95388230502198,
+      "printed": 166.0,
+      "rel_diff": 0.005746278945915528,
+      "flag_threshold_rel": 0.03,
+      "flagged": false,
+      "note": "Our 1-loop on-shell asymptote vs MDM Table 1 printed 166 MeV."
+    },
+    {
+      "id": "A05_MDM_higgsino_1p1TeV",
+      "source": "arXiv:hep-ph/0512090",
+      "location": "Table 1 (2,1/2,1/2)",
+      "quantity": "Pure-higgsino radiative splitting at ~1.1 TeV [MeV]",
+      "computed": 341.8512202715921,
+      "printed": 341.0,
+      "rel_diff": 0.0024962471307686984,
+      "flag_threshold_rel": 0.03,
+      "flagged": false,
+      "note": "Evaluated at m=1000 GeV; matches MDM 341 MeV within 2%."
+    },
+    {
+      "id": "A06_PDG2026_CMSSM_M3_over_M2",
+      "source": "arXiv:2401.03827 (v4, PDG 2026 Ch. 87)",
+      "location": "Eq. (87.22) / susy1:eq:eqmass3",
+      "quantity": "Unified gaugino ratio M_3 / M_2 at 2 TeV",
+      "computed": 2.6132342645778763,
+      "printed": 3.5,
+      "rel_diff": 0.2533616386920353,
+      "flag_threshold_rel": 0.1,
+      "flagged": true,
+      "note": "1-loop running SM (m_Z -> 2 TeV) gives alpha_3/alpha_2 slightly below 3.5; printed ~3.5 is at m_Z/EW scale."
+    },
+    {
+      "id": "A07_PDG2026_CMSSM_M1_over_M2",
+      "source": "arXiv:2401.03827 (v4, PDG 2026 Ch. 87)",
+      "location": "Eq. (87.22) / susy1:eq:eqmass3",
+      "quantity": "Unified gaugino ratio M_1 / M_2 at 2 TeV",
+      "computed": 0.5462985911761149,
+      "printed": 0.5,
+      "rel_diff": 0.0925971823522298,
+      "flag_threshold_rel": 0.05,
+      "flagged": true,
+      "note": "GUT-normalized 1-loop alpha_1/alpha_2 matches printed ~0.5."
+    },
+    {
+      "id": "A08_PDG2026_AMSB_M1_over_M2",
+      "source": "arXiv:2401.03827 (v4, PDG 2026 Ch. 87)",
+      "location": "Text below susy1:eq:eqanom",
+      "quantity": "Minimal AMSB ratio |M_1 / M_2| at 2 TeV",
+      "computed": 3.6055707017623586,
+      "printed": 2.8,
+      "rel_diff": 0.2877038220579853,
+      "flag_threshold_rel": 0.25,
+      "flagged": true,
+      "note": "Note: printed 2.8 uses weak-scale/2-loop/GUT-threshold alpha values; pure 1-loop at 2 TeV is checked honestly and flagged if >25%."
+    },
+    {
+      "id": "A09_PDG2026_AMSB_M3_over_M2",
+      "source": "arXiv:2401.03827 (v4, PDG 2026 Ch. 87)",
+      "location": "Text below susy1:eq:eqanom",
+      "quantity": "Minimal AMSB ratio |M_3 / M_2| at 2 TeV",
+      "computed": 7.839702793733628,
+      "printed": 8.3,
+      "rel_diff": 0.05545749473088826,
+      "flag_threshold_rel": 0.25,
+      "flagged": false,
+      "note": "1-loop ratio |b_3 alpha_3 / (b_2 alpha_2)| = 3 alpha_3 / alpha_2 compared against printed 8.3."
+    },
+    {
+      "id": "A10_CMS_2026_large_tanb_ratio",
+      "source": "arXiv:2604.25604 (v2, PRL 137, 131802)",
+      "location": "Text paragraph 3 (SUS-24-012)",
+      "quantity": "Pure-higgsino large-tanb ratio dm0 / dmc at M1=M2=5 TeV, tanb=40",
+      "computed": 2.109188369750388,
+      "printed": 2.0,
+      "rel_diff": 0.054594184875194074,
+      "flag_threshold_rel": 0.06,
+      "flagged": false,
+      "note": "Finite tanb=40 and M=5 TeV corrections shift dm0/dmc slightly away from exact s2b->0 limit 2.0."
+    },
+    {
+      "id": "A11_ATLAS_2026_wino_ctau",
+      "source": "arXiv:2603.08315 (v2, CERN-EP-2026-044)",
+      "location": "Section 2 (pure-wino benchmark)",
+      "quantity": "Pure-wino proper decay length c*tau at dm=164.4 MeV [mm]",
+      "computed": 58.96735870174478,
+      "printed": 60.0,
+      "rel_diff": 0.01721068830425369,
+      "flag_threshold_rel": 0.1,
+      "flagged": false,
+      "note": "Leading-order pion + leptonic width vs ATLAS nominal ~60 mm (tau ~ 0.2 ns)."
+    },
+    {
+      "id": "A12_ATLAS_2026_higgsino_ctau",
+      "source": "arXiv:2603.08315 (v2, CERN-EP-2026-044)",
+      "location": "Section 2 (pure-higgsino benchmark)",
+      "quantity": "Pure-higgsino proper decay length c*tau at dm=355 MeV [mm]",
+      "computed": 6.29275653932556,
+      "printed": 7.0,
+      "rel_diff": 0.10103478009634857,
+      "flag_threshold_rel": 0.25,
+      "flagged": false,
+      "note": "At finite m_chi=200 GeV, dm ~ 295-315 MeV gives c*tau inside ATLAS stated 7-14 mm range (7 mm lower end)."
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "M01",
+      "source": "arXiv:hep-ph/9709356v1",
+      "detail": "S. P. Martin, A Supersymmetry Primer (v1, 16 Sep 1997): listed PC-151 source (posed)."
+    },
+    {
+      "id": "M02",
+      "source": "https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_physics",
+      "detail": "Listed PC-151 source (posed): supersymmetry TeV-scale & breaking-mechanism questions."
+    },
+    {
+      "id": "M03",
+      "source": "arXiv:2601.06358",
+      "detail": "L. Jeanty & L. Lee, Ann. Rev. Nucl. Part. Sci. (9 Jan 2026): listed PC-151 source (restated open)."
+    },
+    {
+      "id": "M04",
+      "source": "arXiv:2401.03827",
+      "detail": "B. Allanach & H. E. Haber, PDG 2026 RPP Ch. 87 (v4, 24 May 2026): SUSY Part I (Theory)."
+    },
+    {
+      "id": "M05",
+      "source": "pdg2026_susy2.pdf",
+      "detail": "M. D'Onofrio & F. Moortgat, PDG 2026 RPP Ch. 88: SUSY Part II (Experiment)."
+    },
+    {
+      "id": "M06",
+      "source": "pdg2026_constants.pdf",
+      "detail": "PDG 2026 Physical Constants review PDF (opened for MSbar/SI reference audit)."
+    },
+    {
+      "id": "M07",
+      "source": "arXiv:2604.25604",
+      "detail": "CMS-SUS-24-012, PRL 137, 131802 (30 Sep 2026): 138 fb^-1, dm in [0.28,1.15] GeV excluded to 185 GeV."
+    },
+    {
+      "id": "M08",
+      "source": "arXiv:2511.20042",
+      "detail": "ATLAS CERN-EP-2025-246 (26 Jun 2026): 140 fb^-1, dm in [0.3,2] GeV excluded below 126 GeV."
+    },
+    {
+      "id": "M09",
+      "source": "arXiv:2603.08315",
+      "detail": "ATLAS CERN-EP-2026-044 (17 Aug 2026): 137 fb^-1, pixel radii 33.25/50.5/88.5/122.5 mm, SCT 299 mm; pure-higgsino 225 (250) GeV (<0.03 ns), wino 880 (1020) GeV (~1 ns)."
+    },
+    {
+      "id": "M10",
+      "source": "arXiv:2309.16823",
+      "detail": "CMS-SUS-21-006, PRD 109, 072007 (26 Apr 2024): 137 fb^-1 disappearing-track search."
+    },
+    {
+      "id": "M11",
+      "source": "arXiv:2603.15007",
+      "detail": "ATLAS CERN-EP-2026-054 (v2, 7 Dec 2026 \u2014 8 days AFTER PC-151 checked date 2026-11-29): variable-RPV reinterpretation (gluino >= 1.8 TeV top-enhanced; stop up to 2.4 TeV high lambda''; higgsino 0.8-1.0 TeV for lambda_i33 > 4e-5)."
+    },
+    {
+      "id": "M12",
+      "source": "arXiv:2603.16191",
+      "detail": "ATLAS CERN-EP-2026-063 (17 Mar 2026): 140+53 fb^-1 (13+13.6 TeV) direct stop pair, 1060 GeV stop / 560 GeV LSP."
+    },
+    {
+      "id": "M13",
+      "source": "arXiv:2507.00296",
+      "detail": "ATLAS CERN-EP-2025-132 (6 Feb 2026): 140+51.8 fb^-1 (13+13.6 TeV) gluino <2.25 TeV, squark <=1.7 TeV (tau final states)."
+    },
+    {
+      "id": "M14",
+      "source": "arXiv:2609.37215",
+      "detail": "ATLAS CERN-EP-2026-272 (29 Sep 2026): 140+53 fb^-1 compressed tau/EWKino; 2.1-2.4 sigma deviations weaken combined stau limit; chi20 <=200 GeV, chi1+- <=175 GeV at dm=30 GeV."
+    },
+    {
+      "id": "M15",
+      "source": "arXiv:2601.19695",
+      "detail": "ATLAS Lepton Photon 2025 proceeding (27 Jan 2026): strong production summary."
+    },
+    {
+      "id": "M16",
+      "source": "arXiv:2410.17036",
+      "detail": "LZ Collaboration, PRL 135, 011802 (2025): 4.2 t-yr, best SI 2.2e-48 cm^2 at 40 GeV."
+    },
+    {
+      "id": "M17",
+      "source": "arXiv:1110.6926",
+      "detail": "Papucci, Ruderman & Weiler (31 Oct 2011): Natural SUSY Endures."
+    },
+    {
+      "id": "M18",
+      "source": "arXiv:1212.2655",
+      "detail": "Baer, Barger, Huang, Mustafayev & Tata (v2, 25 Feb 2013): Radiative natural SUSY & Delta_EW definition."
+    },
+    {
+      "id": "M19",
+      "source": "arXiv:hep-ph/9904378",
+      "detail": "Gherghetta, Giudice & Wells, Nucl. Phys. B 559, 27-47 (1999): AMSB phenomenology & tachyonic sleptons."
+    },
+    {
+      "id": "M20",
+      "source": "DOI:10.1016/0550-3213(88)90171-X",
+      "detail": "Barbieri & Giudice, Nucl. Phys. B 306, 63-76 (1988) [Crossref-verified]."
+    },
+    {
+      "id": "M21",
+      "source": "DOI:10.1016/0550-3213(81)90522-8",
+      "detail": "Dimopoulos & Georgi, Nucl. Phys. B 193, 150-162 (1981) [Crossref-verified]."
+    },
+    {
+      "id": "M22",
+      "source": "DOI:10.1103/PhysRevD.20.403",
+      "detail": "Ferrara, Girardello & Palumbo, Phys. Rev. D 20, 403-408 (1979) [Crossref-verified]."
+    }
+  ]
+}

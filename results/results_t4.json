@@ -1,0 +1,187 @@
+{
+  "theorem": "T4_susy_breaking_mediation_and_supertrace",
+  "supertrace_sum_rule": {
+    "ORaifeartaigh_STr_M2": "0",
+    "MSSM_Tr_Y_chiral": "0",
+    "benchmark_scalar_m2_over_m2": [
+      0.0,
+      0.0,
+      0.5,
+      1.0,
+      1.0,
+      1.5
+    ],
+    "benchmark_fermion_m2_over_m2": [
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "gaugino_mediation_fingerprints": [
+    {
+      "M_SUSY_TeV": 1.0,
+      "alpha_1_2_3": [
+        0.017407257810031444,
+        0.03248129685881257,
+        0.08974547624438563
+      ],
+      "CMSSM_mGMSB_M1_M2_M3_ratio": [
+        1.0,
+        1.8659628767084881,
+        5.155635495480923
+      ],
+      "AMSB_M_over_m32_signed": [
+        0.009142488716266967,
+        0.0025847794765576364,
+        -0.02142515424664536
+      ],
+      "AMSB_abs_M1_M2_M3_norm_M2": [
+        3.5370478600529474,
+        1.0,
+        8.28896795295628
+      ],
+      "AMSB_forces_wino_LSP": true
+    },
+    {
+      "M_SUSY_TeV": 2.0,
+      "alpha_1_2_3": [
+        0.017545398957385473,
+        0.03211686656488047,
+        0.0839288961782212
+      ],
+      "CMSSM_mGMSB_M1_M2_M3_ratio": [
+        1.0,
+        1.8305007850141453,
+        4.783527372735665
+      ],
+      "AMSB_M_over_m32_signed": [
+        0.00921504200953804,
+        0.002555779035211774,
+        -0.02003654804251558
+      ],
+      "AMSB_abs_M1_M2_M3_norm_M2": [
+        3.6055707017623586,
+        1.0,
+        7.839702793733628
+      ],
+      "AMSB_forces_wino_LSP": true
+    },
+    {
+      "M_SUSY_TeV": 5.0,
+      "alpha_1_2_3": [
+        0.017731412196723986,
+        0.03164748274485681,
+        0.07730560342839188
+      ],
+      "CMSSM_mGMSB_M1_M2_M3_ratio": [
+        1.0,
+        1.7848258443117087,
+        4.359810858306858
+      ],
+      "AMSB_M_over_m32_signed": [
+        0.009312738267058198,
+        0.0025184266576297127,
+        -0.01845535337149551
+      ],
+      "AMSB_abs_M1_M2_M3_norm_M2": [
+        3.6978397758158814,
+        1.0,
+        7.328128184945944
+      ],
+      "AMSB_forces_wino_LSP": true
+    }
+  ],
+  "GMSB_N5_scaling_at_2TeV": [
+    {
+      "N_5": 1,
+      "m_eR_over_M1": 1.0954451150103321,
+      "m_QL_over_M3": 1.6993454941134656,
+      "m_eR_over_M1_times_sqrtN5": 1.0954451150103321
+    },
+    {
+      "N_5": 2,
+      "m_eR_over_M1": 0.7745966692414834,
+      "m_QL_over_M3": 1.2016187224664359,
+      "m_eR_over_M1_times_sqrtN5": 1.0954451150103321
+    },
+    {
+      "N_5": 3,
+      "m_eR_over_M1": 0.6324555320336759,
+      "m_QL_over_M3": 0.981117578472587,
+      "m_eR_over_M1_times_sqrtN5": 1.0954451150103321
+    },
+    {
+      "N_5": 4,
+      "m_eR_over_M1": 0.5477225575051661,
+      "m_QL_over_M3": 0.8496727470567328,
+      "m_eR_over_M1_times_sqrtN5": 1.0954451150103321
+    },
+    {
+      "N_5": 5,
+      "m_eR_over_M1": 0.4898979485566356,
+      "m_QL_over_M3": 0.7599704084191355,
+      "m_eR_over_M1_times_sqrtN5": 1.0954451150103321
+    }
+  ],
+  "AMSB_minimal_sfermion_signs_at_2TeV": {
+    "e_R": {
+      "m2_over_m32_sq": -1.5439454406827432e-05,
+      "is_tachyonic": true
+    },
+    "L": {
+      "m2_over_m32_sq": -1.3657873316948897e-05,
+      "is_tachyonic": true
+    },
+    "Q_L": {
+      "m2_over_m32_sq": 0.0003466293454045994,
+      "is_tachyonic": false
+    },
+    "u_R": {
+      "m2_over_m32_sq": 0.0003499942491169967,
+      "is_tachyonic": false
+    },
+    "d_R": {
+      "m2_over_m32_sq": 0.00035514073391927246,
+      "is_tachyonic": false
+    }
+  },
+  "GMSB_gravitino_NLSP_decay": {
+    "M_Pl_red_GeV": 2.435e+18,
+    "formula_note": "Gamma = cos^2(theta_W) * m_B^5 / (16 pi F^2), F = sqrt(3) M_Pl_red m_{3/2} (verified against Martin hep-ph/9709356v1 once extracted)",
+    "table": [
+      {
+        "sqrt_F_GeV": 100000.0,
+        "m_32_eV": 2.371048333427621,
+        "m_bino_NLSP_GeV": 300.0,
+        "ctau_m": 5.309430928654933e-07
+      },
+      {
+        "sqrt_F_GeV": 1000000.0,
+        "m_32_eV": 237.10483334276213,
+        "m_bino_NLSP_GeV": 300.0,
+        "ctau_m": 0.005309430928654933
+      },
+      {
+        "sqrt_F_GeV": 10000000.0,
+        "m_32_eV": 23710.48333427621,
+        "m_bino_NLSP_GeV": 300.0,
+        "ctau_m": 53.094309286549326
+      },
+      {
+        "sqrt_F_GeV": 100000000.0,
+        "m_32_eV": 2371048.333427621,
+        "m_bino_NLSP_GeV": 300.0,
+        "ctau_m": 530943.0928654933
+      },
+      {
+        "sqrt_F_GeV": 1000000000.0,
+        "m_32_eV": 237104833.3427621,
+        "m_bino_NLSP_GeV": 300.0,
+        "ctau_m": 5309430928.654933
+      }
+    ]
+  }
+}
